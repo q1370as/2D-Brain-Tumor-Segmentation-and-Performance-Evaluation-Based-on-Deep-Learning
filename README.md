@@ -92,9 +92,6 @@
 │
 ├── README.md
 │   └── 專案說明文件
-│
-└── .gitignore
-    └── Git 忽略檔案設定
 ```
 
 ## 九、使用工具與套件（Technology Stack）
